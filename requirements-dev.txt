@@ -1,0 +1,19 @@
+# Include base requirements
+-r requirements.txt
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=4.0.0
+pytest-mock>=3.10.0
+
+# Code quality
+black>=23.0.0
+flake8>=6.0.0
+mypy>=1.0.0
+
+# Build and publish
+build>=0.10.0
+twine>=4.0.0
+
+# Optional framework dependencies for testing
+Django>=3.2
